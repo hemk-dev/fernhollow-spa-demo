@@ -1,0 +1,1 @@
+{ "name": "Fernhollow Spa", "short_name": "Fernhollow", "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }], "theme_color": "#efe9e0", "background_color": "#efe9e0", "display": "browser" }

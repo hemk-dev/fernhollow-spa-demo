@@ -1,0 +1,15 @@
+{
+  "name": "fernhollow-spa-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Demo day-spa website (fictional brand) built as a static, mobile-first one-page site.",
+  "scripts": {
+    "generate": "python scripts/build_index.py index.html",
+    "serve": "node scripts/serve.mjs --root . --port 4500",
+    "audit": "python scripts/audit_site.py .",
+    "contrast": "python scripts/contrast.py css/tokens.css",
+    "copy": "node scripts/copy-lint.mjs . --kind place",
+    "perf": "node scripts/perf.mjs . --root ."
+  },
+  "engines": { "node": ">=22" }
+}

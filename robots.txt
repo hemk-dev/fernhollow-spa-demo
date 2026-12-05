@@ -1,0 +1,3 @@
+# Demo site: keep it out of search results. For a real client, allow all and list the sitemap.
+User-agent: *
+Disallow: /
